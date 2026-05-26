@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.pem
+credentials.json
+
+# Large data (raw UCI dataset - not redistributed)
+data/raw/
+data/raw/*.txt
+
+# Build artefacts
+build/
+dist/
+*.log
+*.bak
+
+# Jupyter scratch
+*.nb.html
+
+# Real (un-anonymized) README/LICENSE for post-acceptance
+README_REAL.md
+LICENSE_REAL
